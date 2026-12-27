@@ -1,4 +1,4 @@
-"""Paired ablation on the exact same Chronos segment hits. No query labels used."""
+"""Compare frequency penalties on identical segment hits."""
 
 from prepare_benchmark import ROOT, WORK, RESULT, TS, PIN
 from run_alignment import files
@@ -67,7 +67,6 @@ def rank(base, scope, mode):
     assert len(refs) == len(test) and np.isfinite(dists).all()
     hist = table(hpath)
     assert set(hist.index) == set(db)
-    # The selector sees only query names and historical detector scores.
     pd.DataFrame({"file": names}).to_csv(dest / "names.csv", index=False)
     choices = {}
     selected = {}
@@ -112,7 +111,6 @@ def rank(base, scope, mode):
         for j, s in stats.items():
             audit.append(dict(query=q, parent=db[j], **s))
     pd.DataFrame(audit).to_csv(dest / "ranks.csv", index=False)
-    # Only now reveal the stored VUS for these queries.
     truth = table(tpath)
     assert set(truth.index) == set(names)
     prior = pd.read_csv(RESULT / scope / "decisions.csv", dtype={"neighbors": str})

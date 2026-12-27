@@ -1,4 +1,4 @@
-"""Keep the small preparation log and version identifiers free of machine-specific paths."""
+"""Strip local paths from logs."""
 
 from prepare_benchmark import WORK, RESULT, ROOT, PIN
 import chronos_model

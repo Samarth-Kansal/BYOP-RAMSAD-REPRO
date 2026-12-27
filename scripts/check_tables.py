@@ -18,7 +18,6 @@ def check_tables(upstream: Path, output: Path):
     for split in ("train", "test"):
         table = pd.read_csv(upstream / "data/raw/VUS" / f"{split}.csv")
         tables[split] = table
-        # git ls-tree checks names without fetching the other raw CSV contents.
         files = subprocess.check_output(
             ["git", "ls-tree", "--name-only", f"HEAD:data/raw/{split.title()}"],
             cwd=upstream, text=True,

@@ -55,7 +55,6 @@ def inspect():
     print("Seed", seed, "projection training", ids(train), "validation", ids(val))
     names = train.dataset_name.to_numpy()
     eligible = names[:, None] != names[None, :]
-    # Identical text has cosine 1 under a deterministic nonzero description encoder.
     print("Assuming identical nonzero text embeddings, threshold", model["desc_similarity_threshold"])
     print("Eligible directional pairs", int(eligible.sum()), "all positive. Negative pairs 0.")
     print("With every eligible pair positive, the loss ratio is 1 and -log(1) = 0.")

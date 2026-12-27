@@ -1,4 +1,4 @@
-"""Fetch the pinned Amazon model once. Subsequent experiments verify it offline."""
+"""Download and verify Chronos-2."""
 from hashlib import file_digest
 from pathlib import Path
 

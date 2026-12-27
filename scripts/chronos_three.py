@@ -85,13 +85,11 @@ def encode(split):
 def search(history, query):
     db, x, names = history
     test, y, queries = query
-    # Independently calculate every cosine in double precision for comparison.
     def unit(v):
         v = v.astype(np.float64)
         return v / np.linalg.norm(v, axis=1, keepdims=True)
 
     cos = unit(y) @ unit(x).T
-    # Check all nine cells with the scalar formula before ranking the matches.
     pairwise = np.zeros_like(cos)
     for i, a in enumerate(y):
         for j, b in enumerate(x):
@@ -126,7 +124,6 @@ def search(history, query):
         out_csv=OUT / "retrieval.csv", top_k=WIDTH, batch_size=2048,
         aggregation_strategy="frequency_penalty", seg_pos_col="seg_pos", embed_column=COLUMN,
     )
-    # Compare upstream scores to the formula, counting each query segment once per parent.
     groups = hits.groupby("parent")
     summary = pd.DataFrame({"hits": groups.size(), "covered": groups["query"].nunique(),
                             "mean_distance": groups.distance.mean()})
@@ -175,7 +172,6 @@ def recommend(query_name, retrieval, available):
 
 
 def evaluate(query_name, models, choices):
-    # Only now read the query's precomputed detector scores.
     test = RAW / "VUS/test.csv"
     subprocess.run([sys.executable, str(UP / "scripts/evaluate_k_sweep.py"),
                     "--k-dir", str(OUT / "eval_k"), "--test-csv", str(test)], check=True)

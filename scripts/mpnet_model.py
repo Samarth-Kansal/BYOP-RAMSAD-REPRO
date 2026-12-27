@@ -1,4 +1,4 @@
-"""Fetch the pinned MPNet model once. Subsequent experiments verify it offline."""
+"""Download and verify MPNet."""
 
 from hashlib import file_digest
 from pathlib import Path

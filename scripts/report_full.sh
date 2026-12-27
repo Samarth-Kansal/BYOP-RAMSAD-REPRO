@@ -1,5 +1,4 @@
 #!/bin/bash
-# Recompute the compact reports from the offline logs, checkpoints and selection files.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 py=.venv-alignment/bin/python

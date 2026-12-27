@@ -54,7 +54,6 @@ def real_segments(tables, work):
             np.testing.assert_array_equal(rows.label, original.Label.to_numpy()[::8192])
             print(name, "valid points per segment", valid.sum(axis=1).tolist())
 
-    # On this miniature split, does the OOD script move ID training examples into test?
     subprocess.run([
         sys.executable, str(UP / "scripts/build_ood_splits_from_id.py"),
         "--id-root", str(work), "--out-root", str(work / "ood"), "--domains", "facility",
@@ -72,14 +71,14 @@ def synthetic_retrieval(work):
              for s in ("train", "test") for t in ("segments", "series")}
     db = pd.read_parquet(paths["train_segments_parquet"])
     query = pd.read_parquet(paths["test_segments_parquet"])
-    col = "amazon_chronos-2"  # Fixture column name only
+    col = "amazon_chronos-2"
     print("Synthetic 8D vectors, RNG seeds 0,1,100,101 (train), 500,501 (test)")
     print("First query vector", np.round(query[col].iloc[0], 6))
     indices, distances = retrieve.compute_segment_topk_cosine(query, db, col, col, 2, 8)
     assert indices == [[1, 3], [2, 3]]
     for i, hits in enumerate(indices):
         for j, dist in zip(hits, distances[i]):
-            cosine = np.dot(query[col].iloc[i], db[col].iloc[j])  # unit vectors
+            cosine = np.dot(query[col].iloc[i], db[col].iloc[j])
             np.testing.assert_allclose(1 - dist, cosine, atol=1e-6)
             print(f"query[{i}] -> {db.csv_name[j]}[{db.seg_pos[j]}] cosine={1-dist:.6f} distance={dist:.6f}")
 
@@ -93,11 +92,9 @@ def synthetic_retrieval(work):
         print(result.to_string(index=False))
         row = result.iloc[0]
         assert [row["top-1"], row["top-2"]] == ["020_b.csv", "010_a.csv"]
-        # b matches three times across both query segments. a matches only once.
         b = np.mean([distances[0][1], *distances[1]])
         a = distances[0][0] * (2 if strategy == "frequency_penalty" else 1)
         np.testing.assert_allclose([row["dist-1"], row["dist-2"]], [b, a])
-    # Both strategies return both rows. Use default frequency penalty for selection.
     neighbors = OUT / "synthetic_frequency_penalty.csv"
     selection_args = dict(
         train_perf_path=work / "train.csv", test_perf_path=work / "test.csv",
@@ -114,7 +111,6 @@ def synthetic_retrieval(work):
     np.testing.assert_allclose([scores[m] for m in ranked], [0.6, 0.575])
     assert list(pd.read_csv(selected).selected_model) == [ranked[0]] == ["CNN"]
 
-    # Hold search width fixed. Only the first neighbor now contributes.
     first = OUT / "synthetic_selection_k1.csv"
     select.run_selection(**selection_args, k=1, out_csv=first)
     assert list(pd.read_csv(first).selected_model) == ["IForest"]

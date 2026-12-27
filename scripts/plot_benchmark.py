@@ -1,4 +1,4 @@
-"""Scientific figures from verified CSVs. No model execution."""
+"""Plot benchmark results from CSV files."""
 
 from prepare_benchmark import RESULT
 import matplotlib

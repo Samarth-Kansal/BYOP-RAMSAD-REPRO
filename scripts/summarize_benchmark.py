@@ -124,7 +124,6 @@ def summarize(scope):
         sub = both[both["query"].isin(test.index)]
         sub.groupby(["mode", "k"]).vus.agg(["size", "mean"]).to_csv(dest / "original_test_only.csv")
     if scope != "pilot":
-        # Reference baselines computed from released tables, separate from the selector.
         truth = allseries.loc[sorted(expected)]
         global_best = allseries.mean().idxmax()
         refs = {

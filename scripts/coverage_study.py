@@ -19,7 +19,6 @@ def projected(path, project):
 
 
 def shortlist(sim, keep, series, groups):
-    # Same partial sort and frequency adjustment as retrieve.py. Keep the original parent IDs.
     candidates = np.flatnonzero(keep[series])
     assert len(candidates) >= 10
     scores = sim[:, candidates]

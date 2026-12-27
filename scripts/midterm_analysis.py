@@ -1,4 +1,4 @@
-"""Post-selection label audit and paired summaries for the proposal's midterm."""
+"""Audit labels after selection and summarize paired results."""
 
 from pathlib import Path
 import hashlib
@@ -147,7 +147,6 @@ def compare(pairs, s):
 
 
 def movement(b, d):
-    # Only now join label positions to candidate ranks, for diagnosis.
     affected = b[b.affected].groupby("query").pos.agg(set).to_dict()
     ranks = pd.read_csv(OUT / "id/chronos/id/ranks.csv", dtype={"positions": str})
 
@@ -190,7 +189,6 @@ def movement(b, d):
         )
     )
     print("Available neighbors", g.on_neighbors.str.split().str.len().value_counts())
-    # Reconstruct the historical winner and runner-up for the three walkthroughs.
     hist = pd.read_csv(CACHE / "id/train.csv")
     detectors = sorted(hist.columns[1:33])
     assert hist.columns[33] == "anomaly_len" and len(detectors) == 32

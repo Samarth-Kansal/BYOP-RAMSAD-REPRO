@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Run once from a fresh checkout. Leave existing checkouts alone.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 pin=$(cat scripts/upstream.commit)
