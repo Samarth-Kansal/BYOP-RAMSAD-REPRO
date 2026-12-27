@@ -1,0 +1,3 @@
+scope,mode,verified,missing_scores,k6_fewer_than_six
+fixed,chronos,2510,0,11
+fixed,alignment,2510,0,15

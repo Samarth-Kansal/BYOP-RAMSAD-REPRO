@@ -1,0 +1,7 @@
+query,rank,segment,parent,distance
+023[0],1,003[0],003_NAB_id_3_WebService_tr_1362_1st_1462.csv,0.519192099571228
+023[0],2,003[1],003_NAB_id_3_WebService_tr_1362_1st_1462.csv,0.564336895942688
+023[1],1,003[0],003_NAB_id_3_WebService_tr_1362_1st_1462.csv,0.49548041820526123
+023[1],2,003[1],003_NAB_id_3_WebService_tr_1362_1st_1462.csv,0.5373777747154236
+023[2],1,001[0],001_NAB_id_1_Facility_tr_1007_1st_2014.csv,0.22594642639160156
+023[2],2,003[0],003_NAB_id_3_WebService_tr_1362_1st_1462.csv,0.6078360080718994

@@ -1,0 +1,2 @@
+time_series,selected_model,selected_models,rationale
+005_q,CNN,CNN,neighbor mean VUS argmax | K=2 | N=1 | highest mean VUS (0.6000)

@@ -1,0 +1,252 @@
+time_series,selected_model,selected_models
+002_NAB_id_2_WebService_tr_1500_1st_4106,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);USAD;IForest;Series2Graph;OmniAnomaly;CNN;FITS;SR
+006_NAB_id_6_Traffic_tr_2579_1st_5839,Sub-LOF,Sub-LOF;MatrixProfile;Sub-KNN;LSTMAD;LOF;Sub-PCA;CNN;USAD;OmniAnomaly;MOMENT (ZS)
+013_NAB_id_13_Traffic_tr_623_1st_2084,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);OmniAnomaly;Series2Graph;LSTMAD;CNN;Sub-LOF;IForest;LOF
+014_NAB_id_14_WebService_tr_500_1st_1045,Sub-PCA,Sub-PCA;USAD;OmniAnomaly;LSTMAD;SR;TranAD;CNN;TimesFM;Chronos;IForest
+023_NAB_id_23_Facility_tr_4512_1st_16551,LOF,LOF;AutoEncoder;Sub-PCA;Sub-LOF;POLY;MOMENT (ZS);MOMENT (FT);Series2Graph;KShapeAD;KMeansAD
+027_NAB_id_27_Facility_tr_757_1st_2582,Sub-PCA,Sub-PCA;Lag-Llama;MOMENT (ZS);MOMENT (FT);POLY;SR;CNN;TimesFM;Chronos;IForest
+035_WSD_id_7_WebService_tr_4555_1st_11911,MOMENT (FT),MOMENT (FT);MOMENT (ZS);USAD;FITS;CNN;TimesNet;OFA;LSTMAD;Series2Graph;SR
+042_WSD_id_14_WebService_tr_3015_1st_3115,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;TimesNet;USAD;CNN;OFA;LSTMAD;Series2Graph;SR
+043_WSD_id_15_WebService_tr_4521_1st_6828,MOMENT (FT),MOMENT (FT);MOMENT (ZS);USAD;TimesNet;CNN;LSTMAD;FITS;SR;TimesFM;Series2Graph
+044_WSD_id_16_WebService_tr_4559_1st_6975,CNN,CNN;MOMENT (ZS);MOMENT (FT);Lag-Llama;LSTMAD;FITS;TimesNet;SR;TimesFM;OFA
+049_WSD_id_21_WebService_tr_4297_1st_7097,KMeansAD,KMeansAD;KShapeAD;Sub-LOF;Sub-KNN;SAND;Sub-OCSVM;USAD;MatrixProfile;LOF;LSTMAD
+061_WSD_id_33_WebService_tr_4559_1st_9722,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Sub-PCA;USAD;CNN;Lag-Llama;LOF;LSTMAD;SR;POLY
+062_WSD_id_34_WebService_tr_3371_1st_3471,USAD,USAD;Sub-PCA;MOMENT (FT);MOMENT (ZS);LSTMAD;OmniAnomaly;CNN;TimesNet;FITS;IForest
+063_WSD_id_35_WebService_tr_2290_1st_2390,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;TimesNet;OFA;CNN;USAD;LSTMAD;Series2Graph;SR
+064_WSD_id_36_WebService_tr_4559_1st_10195,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;TimesNet;CNN;OFA;USAD;LSTMAD;LOF;SR
+067_WSD_id_39_WebService_tr_4559_1st_13973,MOMENT (FT),MOMENT (FT);MOMENT (ZS);USAD;CNN;TimesNet;LSTMAD;FITS;SR;TimesFM;Series2Graph
+071_WSD_id_43_WebService_tr_3387_1st_3487,Sub-PCA,Sub-PCA;LSTMAD;SR;OmniAnomaly;USAD;TranAD;TimesFM;CNN;Chronos;IForest
+076_WSD_id_48_WebService_tr_3821_1st_7083,MOMENT (FT),MOMENT (FT);USAD;MOMENT (ZS);Sub-PCA;CNN;OmniAnomaly;LSTMAD;TimesNet;FITS;IForest
+083_WSD_id_55_WebService_tr_4599_1st_4863,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);USAD;IForest;SR;Series2Graph;OmniAnomaly;LSTMAD;CNN
+085_WSD_id_57_WebService_tr_780_1st_880,MOMENT (FT),MOMENT (FT);MOMENT (ZS);USAD;TimesNet;FITS;KMeansAD;CNN;OFA;LSTMAD;KShapeAD
+086_WSD_id_58_WebService_tr_4436_1st_9529,MOMENT (FT),MOMENT (FT);MOMENT (ZS);USAD;Sub-PCA;FITS;CNN;LSTMAD;Series2Graph;OmniAnomaly;SR
+100_WSD_id_72_WebService_tr_4559_1st_10254,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;TimesNet;OFA;CNN;USAD;LSTMAD;Series2Graph;SR
+102_WSD_id_74_WebService_tr_3306_1st_3639,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;TimesNet;OFA;USAD;CNN;Series2Graph;LSTMAD;TimesFM
+103_WSD_id_75_WebService_tr_1375_1st_1475,MOMENT (FT),MOMENT (FT);MOMENT (ZS);USAD;FITS;CNN;LSTMAD;OmniAnomaly;Sub-PCA;MatrixProfile;TimesNet
+105_WSD_id_77_WebService_tr_2348_1st_2448,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;TimesNet;OFA;CNN;SAND;LSTMAD;USAD;LOF
+109_WSD_id_81_WebService_tr_3175_1st_3275,USAD,USAD;MOMENT (FT);MOMENT (ZS);Sub-PCA;IForest;SR;Series2Graph;OmniAnomaly;LSTMAD;CNN
+110_WSD_id_82_WebService_tr_500_1st_375,USAD,USAD;MOMENT (FT);MOMENT (ZS);Sub-PCA;Series2Graph;MatrixProfile;OmniAnomaly;Sub-KNN;FITS;KMeansAD
+111_WSD_id_83_WebService_tr_3934_1st_7531,Sub-PCA,Sub-PCA;USAD;CNN;IForest;LSTMAD;OmniAnomaly;MOMENT (FT);MOMENT (ZS);TranAD;FITS
+112_WSD_id_84_WebService_tr_2442_1st_2542,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;TimesNet;OFA;CNN;USAD;LSTMAD;SR;LOF
+119_WSD_id_91_WebService_tr_4559_1st_12353,MOMENT (FT),MOMENT (FT);MOMENT (ZS);OFA;FITS;TimesNet;CNN;LOF;USAD;LSTMAD;POLY
+122_WSD_id_94_WebService_tr_4559_1st_8618,Sub-PCA,Sub-PCA;USAD;CNN;LSTMAD;OmniAnomaly;TranAD;IForest;POLY;SR;LOF
+128_WSD_id_100_WebService_tr_4068_1st_4168,Sub-PCA,Sub-PCA;Sub-LOF;USAD;KShapeAD;MOMENT (FT);MOMENT (ZS);Sub-KNN;SAND;MatrixProfile;KMeansAD
+129_WSD_id_101_WebService_tr_4448_1st_9592,USAD,USAD;MOMENT (FT);MOMENT (ZS);Sub-PCA;OmniAnomaly;MatrixProfile;Sub-KNN;Series2Graph;Sub-IForest;SR
+130_WSD_id_102_WebService_tr_2362_1st_2462,Sub-PCA,Sub-PCA;USAD;LSTMAD;SR;CNN;OmniAnomaly;LOF;Series2Graph;MOMENT (FT);MOMENT (ZS)
+133_WSD_id_105_WebService_tr_3934_1st_5937,MOMENT (ZS),MOMENT (ZS);MOMENT (FT);USAD;OFA;FITS;CNN;TimesNet;LSTMAD;POLY;SR
+138_WSD_id_110_WebService_tr_4584_1st_6039,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;OFA;TimesNet;SAND;CNN;LOF;KShapeAD;Sub-LOF
+144_MSL_id_5_Sensor_tr_1525_1st_4590,Series2Graph,Series2Graph;Sub-PCA;SR;OmniAnomaly;POLY;CNN;LSTMAD;KMeansAD;TimesFM;Chronos
+145_MSL_id_6_Sensor_tr_530_1st_630,MOMENT (ZS),MOMENT (ZS);MOMENT (FT);Series2Graph;IForest;CNN;Lag-Llama;Sub-PCA;LOF;AutoEncoder;TimesNet
+156_Stock_id_8_Finance_tr_500_1st_24,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);Series2Graph;USAD;AutoEncoder;Sub-IForest;MatrixProfile;Sub-HBOS;FITS
+160_Stock_id_12_Finance_tr_500_1st_14,Sub-IForest,Sub-IForest;Sub-PCA;IForest;AutoEncoder;Series2Graph;MatrixProfile;LOF;KShapeAD;SR;OFA
+163_Stock_id_15_Finance_tr_500_1st_3,MatrixProfile,MatrixProfile;LOF;USAD;KShapeAD;MOMENT (FT);Sub-KNN;MOMENT (ZS);OmniAnomaly;Sub-PCA;SAND
+164_Stock_id_16_Finance_tr_500_1st_8,Sub-IForest,Sub-IForest;Series2Graph;Sub-PCA;AutoEncoder;KShapeAD;MatrixProfile;Sub-LOF;SAND;Sub-KNN;KMeansAD
+165_Stock_id_17_Finance_tr_500_1st_7,Sub-IForest,Sub-IForest;Sub-PCA;Series2Graph;OFA;POLY;IForest;MOMENT (FT);Sub-LOF;MOMENT (ZS);AutoEncoder
+168_Stock_id_20_Finance_tr_500_1st_1,MatrixProfile,MatrixProfile;LOF;KShapeAD;USAD;Sub-KNN;OmniAnomaly;Sub-PCA;SAND;Sub-LOF;KMeansAD
+177_MITDB_id_8_Medical_tr_17675_1st_17775,KShapeAD,KShapeAD;SAND;MatrixProfile;Sub-PCA;Series2Graph;USAD;Sub-KNN;KMeansAD;LOF;MOMENT (ZS)
+179_SMD_id_2_Facility_tr_5925_1st_17580,LOF,LOF;Sub-LOF;MOMENT (FT);MOMENT (ZS);TimesNet;CNN;Lag-Llama;Series2Graph;AutoEncoder;POLY
+180_SMD_id_3_Facility_tr_5925_1st_17580,Sub-PCA,Sub-PCA;SR;OmniAnomaly;Series2Graph;POLY;CNN;LSTMAD;TimesFM;Chronos;TranAD
+185_SMD_id_8_Facility_tr_5000_1st_15144,Series2Graph,Series2Graph;Sub-PCA;USAD;MOMENT (ZS);MOMENT (FT);AutoEncoder;SAND;Sub-KNN;KShapeAD;FITS
+187_SMD_id_10_Facility_tr_5000_1st_15849,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Series2Graph;SR;TimesNet;Lag-Llama;AutoEncoder;OFA;TimesFM;Chronos
+188_SMD_id_11_Facility_tr_500_1st_392,Sub-PCA,Sub-PCA;SR;OmniAnomaly;Series2Graph;POLY;CNN;LSTMAD;TimesFM;Chronos;TranAD
+189_SMD_id_12_Facility_tr_5925_1st_17580,Sub-LOF,Sub-LOF;MOMENT (FT);LOF;MOMENT (ZS);KShapeAD;OFA;SAND;SR;TimesFM;Sub-PCA
+191_SMD_id_14_Facility_tr_4596_1st_4696,MOMENT (ZS),MOMENT (ZS);MOMENT (FT);LOF;Sub-LOF;TimesNet;FITS;SR;CNN;Sub-MCD;POLY
+194_SMD_id_17_Facility_tr_5925_1st_17580,Series2Graph,Series2Graph;SR;POLY;MOMENT (FT);MOMENT (ZS);CNN;TimesFM;Chronos;Sub-PCA;OmniAnomaly
+197_SMD_id_20_Facility_tr_5000_1st_15144,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);Series2Graph;FITS;USAD;TimesNet;CNN;SR;AutoEncoder
+198_SMD_id_21_Facility_tr_5925_1st_17580,Sub-PCA,Sub-PCA;Series2Graph;MOMENT (ZS);MOMENT (FT);SR;Sub-IForest;USAD;Sub-HBOS;CNN;TimesNet
+199_SMD_id_22_Facility_tr_5925_1st_17580,LOF,LOF;Sub-LOF;MOMENT (FT);MOMENT (ZS);POLY;KShapeAD;OFA;SR;SAND;TimesNet
+206_SMD_id_29_Facility_tr_6250_1st_21230,MOMENT (FT),MOMENT (FT);MOMENT (ZS);KMeansAD;FITS;Sub-KNN;LOF;TimesNet;CNN;SAND;TimesFM
+208_SMD_id_31_Facility_tr_5000_1st_15144,Series2Graph,Series2Graph;MOMENT (ZS);MOMENT (FT);Sub-PCA;Lag-Llama;CNN;SR;FITS;TimesNet;USAD
+209_SMD_id_32_Facility_tr_5925_1st_17580,Lag-Llama,Lag-Llama;CNN;MOMENT (FT);TimesFM;MOMENT (ZS);LOF;AutoEncoder;SR;Chronos;Series2Graph
+213_SMD_id_36_Facility_tr_5925_1st_17580,Sub-PCA,Sub-PCA;SR;Series2Graph;LSTMAD;OmniAnomaly;TimesFM;TranAD;MOMENT (ZS);MOMENT (FT);CNN
+219_LTDB_id_4_Medical_tr_3618_1st_3718,KShapeAD,KShapeAD;SAND;MatrixProfile;Sub-PCA;Sub-KNN;Series2Graph;USAD;LOF;Sub-LOF;KMeansAD
+220_LTDB_id_5_Medical_tr_500_1st_26,MatrixProfile,MatrixProfile;Sub-PCA;Series2Graph;USAD;MOMENT (FT);MOMENT (ZS);OmniAnomaly;Sub-KNN;TranAD;LSTMAD
+224_LTDB_id_9_Medical_tr_4456_1st_4556,KShapeAD,KShapeAD;MatrixProfile;SAND;Series2Graph;Sub-KNN;Sub-PCA;KMeansAD;USAD;LOF;Sub-LOF
+225_MGAB_id_1_Synthetic_tr_25000_1st_38478,MatrixProfile,MatrixProfile;KShapeAD;Series2Graph;SAND;Sub-KNN;Sub-LOF;KMeansAD;Sub-MCD;LOF;Sub-OCSVM
+226_MGAB_id_2_Synthetic_tr_20000_1st_45134,MatrixProfile,MatrixProfile;KShapeAD;Series2Graph;SAND;Sub-KNN;Sub-LOF;KMeansAD;LOF;Sub-MCD;Sub-OCSVM
+229_MGAB_id_5_Synthetic_tr_25000_1st_33098,MatrixProfile,MatrixProfile;KShapeAD;Series2Graph;SAND;Sub-KNN;Sub-LOF;KMeansAD;LOF;Sub-MCD;Sub-OCSVM
+231_MGAB_id_7_Synthetic_tr_25000_1st_35544,MatrixProfile,MatrixProfile;KShapeAD;Series2Graph;SAND;Sub-KNN;Sub-LOF;KMeansAD;LOF;Sub-MCD;Sub-OCSVM
+234_SED_id_1_Medical_tr_3740_1st_3840,Sub-KNN,Sub-KNN;Series2Graph;Sub-PCA;KMeansAD;AutoEncoder;Sub-LOF;SAND;KShapeAD;MatrixProfile;Sub-MCD
+236_SED_id_3_Medical_tr_3740_1st_3840,Sub-PCA,Sub-PCA;MOMENT (FT);IForest;Series2Graph;MOMENT (ZS);USAD;OmniAnomaly;LSTMAD;SR;TranAD
+237_SVDB_id_1_Medical_tr_11587_1st_11687,MatrixProfile,MatrixProfile;KShapeAD;SAND;Series2Graph;Sub-LOF;Sub-KNN;LOF;Sub-MCD;POLY;Sub-HBOS
+239_SVDB_id_3_Medical_tr_50000_1st_106634,KShapeAD,KShapeAD;MatrixProfile;SAND;Series2Graph;Sub-KNN;Sub-PCA;KMeansAD;USAD;LOF;Sub-LOF
+241_SVDB_id_5_Medical_tr_11587_1st_11687,MatrixProfile,MatrixProfile;Sub-LOF;LOF;Sub-MCD;Series2Graph;POLY;Sub-KNN;Sub-HBOS;Sub-PCA;KShapeAD
+245_SVDB_id_9_Medical_tr_12607_1st_12707,MatrixProfile,MatrixProfile;KShapeAD;SAND;Sub-KNN;Sub-LOF;LOF;KMeansAD;AutoEncoder;USAD;Sub-PCA
+246_SVDB_id_10_Medical_tr_20100_1st_68460,KShapeAD,KShapeAD;SAND;MatrixProfile;LOF;Sub-LOF;Sub-PCA;Sub-KNN;Series2Graph;USAD;POLY
+251_SVDB_id_15_Medical_tr_5421_1st_5521,KShapeAD,KShapeAD;SAND;MatrixProfile;Sub-PCA;Series2Graph;Sub-KNN;USAD;LOF;KMeansAD;Sub-LOF
+254_SVDB_id_18_Medical_tr_30824_1st_30924,KShapeAD,KShapeAD;MatrixProfile;SAND;Sub-PCA;USAD;Series2Graph;Sub-KNN;KMeansAD;MOMENT (ZS);LOF
+256_SVDB_id_20_Medical_tr_6264_1st_6364,MatrixProfile,MatrixProfile;Series2Graph;Sub-LOF;Sub-MCD;OmniAnomaly;POLY;Sub-KNN;Sub-HBOS;LOF;Sub-PCA
+262_IOPS_id_3_WebService_tr_7028_1st_7128,USAD,USAD;MOMENT (ZS);MOMENT (FT);FITS;Series2Graph;Sub-PCA;CNN;TimesNet;LSTMAD;OFA
+268_IOPS_id_9_WebService_tr_6216_1st_6316,MOMENT (FT),MOMENT (FT);MOMENT (ZS);USAD;OFA;FITS;LSTMAD;TimesNet;CNN;LOF;Sub-PCA
+276_IOPS_id_17_WebService_tr_19197_1st_19297,USAD,USAD;MOMENT (FT);MOMENT (ZS);FITS;OFA;CNN;TimesNet;LSTMAD;Series2Graph;Sub-PCA
+277_NEK_id_1_WebService_tr_500_1st_17,Sub-PCA,Sub-PCA;USAD;OmniAnomaly;KShapeAD;TranAD;LSTMAD;AutoEncoder;SR;Sub-IForest;Series2Graph
+278_NEK_id_2_WebService_tr_500_1st_64,Sub-PCA,Sub-PCA;SR;USAD;OmniAnomaly;KShapeAD;LSTMAD;TranAD;Sub-KNN;KMeansAD;MatrixProfile
+288_TODS_id_2_Synthetic_tr_500_1st_65,KShapeAD,KShapeAD;KMeansAD;MatrixProfile;SAND;Sub-KNN;Sub-MCD;Series2Graph;Sub-LOF;LOF;Sub-HBOS
+289_TODS_id_3_Synthetic_tr_500_1st_26,MatrixProfile,MatrixProfile;Sub-KNN;LOF;KShapeAD;KMeansAD;Sub-LOF;SAND;Sub-MCD;Sub-HBOS;Series2Graph
+290_TODS_id_4_Synthetic_tr_500_1st_26,MatrixProfile,MatrixProfile;Sub-KNN;LOF;KShapeAD;KMeansAD;Sub-LOF;SAND;Sub-MCD;Sub-HBOS;Series2Graph
+292_TODS_id_6_Synthetic_tr_500_1st_11,MatrixProfile,MatrixProfile;Sub-KNN;LOF;KShapeAD;KMeansAD;Sub-LOF;SAND;Sub-MCD;Sub-HBOS;Series2Graph
+294_TODS_id_8_Synthetic_tr_500_1st_200,KShapeAD,KShapeAD;Sub-MCD;KMeansAD;MatrixProfile;Sub-KNN;Series2Graph;Sub-LOF;LOF;SAND;Sub-HBOS
+296_TODS_id_10_Synthetic_tr_500_1st_26,MatrixProfile,MatrixProfile;Sub-KNN;LOF;KShapeAD;KMeansAD;Sub-LOF;SAND;Sub-MCD;Sub-HBOS;Series2Graph
+299_TODS_id_13_Synthetic_tr_500_1st_65,MOMENT (FT),MOMENT (FT);MOMENT (ZS);FITS;CNN;TimesNet;LSTMAD;OFA;SR;TimesFM;Series2Graph
+301_TODS_id_15_Synthetic_tr_500_1st_245,Sub-KNN,Sub-KNN;LOF;MatrixProfile;MOMENT (FT);MOMENT (ZS);Sub-LOF;OFA;FITS;TimesNet;CNN
+303_UCR_id_1_Medical_tr_2499_1st_8000,Sub-LOF,Sub-LOF;MatrixProfile;Sub-KNN;LOF;LSTMAD;Sub-MCD;KMeansAD;KShapeAD;Sub-OCSVM;SAND
+306_UCR_id_4_Medical_tr_2507_1st_8500,Sub-LOF,Sub-LOF;MatrixProfile;Sub-KNN;LOF;LSTMAD;Sub-MCD;KMeansAD;KShapeAD;Sub-OCSVM;SAND
+309_UCR_id_7_Medical_tr_3000_1st_5948,KShapeAD,KShapeAD;KMeansAD;MatrixProfile;Sub-KNN;Sub-LOF;LOF;SAND;Series2Graph;Sub-MCD;SR
+314_UCR_id_12_HumanActivity_tr_16250_1st_38500,SAND,SAND;KMeansAD;KShapeAD;Sub-KNN;MatrixProfile;Sub-LOF;Sub-MCD;Sub-PCA;LOF;POLY
+326_UCR_id_24_Medical_tr_1875_1st_4187,Sub-KNN,Sub-KNN;MatrixProfile;KShapeAD;KMeansAD;LOF;Sub-LOF;Sub-MCD;SR;Series2Graph;TimesFM
+328_UCR_id_26_Medical_tr_1913_1st_3474,Sub-KNN,Sub-KNN;MatrixProfile;KShapeAD;KMeansAD;LOF;Sub-LOF;Sub-MCD;SR;Series2Graph;TimesFM
+329_UCR_id_27_Medical_tr_7500_1st_17210,Sub-PCA,Sub-PCA;USAD;OmniAnomaly;Series2Graph;IForest;MOMENT (FT);MOMENT (ZS);KMeansAD;TranAD;LSTMAD
+331_UCR_id_29_Facility_tr_50000_1st_837400,CNN,CNN;MOMENT (FT);MOMENT (ZS);TimesNet;POLY;SR;TimesFM;Chronos;OFA;LOF
+332_UCR_id_30_Facility_tr_13750_1st_52600,KShapeAD,KShapeAD;SAND;Series2Graph;Sub-KNN;Sub-IForest;KMeansAD;MatrixProfile;Sub-PCA;Sub-HBOS;AutoEncoder
+334_UCR_id_32_HumanActivity_tr_1671_1st_2764,Sub-LOF,Sub-LOF;LOF;SAND;Sub-PCA;KShapeAD;Series2Graph;MOMENT (FT);MatrixProfile;POLY;Sub-IForest
+336_UCR_id_34_Facility_tr_32191_1st_124159,LOF,LOF;Sub-LOF;KShapeAD;SAND;Sub-MCD;KMeansAD;MatrixProfile;Sub-KNN;Series2Graph;TimesFM
+342_UCR_id_40_Medical_tr_7500_1st_17000,KShapeAD,KShapeAD;SAND;MatrixProfile;Sub-PCA;USAD;Series2Graph;Sub-KNN;KMeansAD;MOMENT (ZS);LOF
+343_UCR_id_41_Facility_tr_14030_1st_52600,KShapeAD,KShapeAD;SAND;Sub-KNN;MatrixProfile;Sub-LOF;Series2Graph;KMeansAD;Sub-PCA;LOF;Sub-HBOS
+351_UCR_id_49_Medical_tr_7464_1st_12190,Sub-PCA,Sub-PCA;USAD;OmniAnomaly;Series2Graph;IForest;MOMENT (FT);MOMENT (ZS);KMeansAD;TranAD;LSTMAD
+353_UCR_id_51_Medical_tr_1875_1st_3198,MatrixProfile,MatrixProfile;Sub-LOF;KShapeAD;KMeansAD;Sub-KNN;LOF;SAND;Series2Graph;Sub-MCD;TimesFM
+357_UCR_id_55_Facility_tr_12500_1st_46600,KShapeAD,KShapeAD;Series2Graph;SAND;Sub-KNN;MatrixProfile;Sub-LOF;KMeansAD;Sub-IForest;Sub-HBOS;Sub-PCA
+364_UCR_id_62_Sensor_tr_2833_1st_5988,KShapeAD,KShapeAD;SAND;Series2Graph;Sub-IForest;Sub-KNN;AutoEncoder;MatrixProfile;Sub-HBOS;KMeansAD;Sub-PCA
+368_UCR_id_66_Facility_tr_50000_1st_125720,Series2Graph,Series2Graph;Sub-PCA;Sub-LOF;OmniAnomaly;POLY;MOMENT (ZS);MOMENT (FT);CNN;LOF;SAND
+369_UCR_id_67_Sensor_tr_2750_1st_5400,MatrixProfile,MatrixProfile;KShapeAD;Sub-LOF;KMeansAD;LOF;Sub-KNN;SAND;Series2Graph;Sub-MCD;Sub-OCSVM
+374_UCR_id_72_Medical_tr_2500_1st_7000,Sub-LOF,Sub-LOF;MatrixProfile;Sub-KNN;LOF;LSTMAD;Sub-MCD;KMeansAD;KShapeAD;Sub-OCSVM;SAND
+380_UCR_id_78_Medical_tr_1830_1st_4675,LOF,LOF;Sub-LOF;MatrixProfile;KShapeAD;KMeansAD;Sub-KNN;TimesFM;SR;SAND;CNN
+381_UCR_id_79_HumanActivity_tr_16000_1st_31200,Sub-LOF,Sub-LOF;MatrixProfile;KShapeAD;LOF;Sub-MCD;Sub-KNN;KMeansAD;SAND;Sub-HBOS;IForest
+382_UCR_id_80_Medical_tr_7500_1st_11800,KShapeAD,KShapeAD;SAND;MatrixProfile;Sub-PCA;Series2Graph;Sub-KNN;USAD;LOF;KMeansAD;Sub-LOF
+384_UCR_id_82_Facility_tr_50000_1st_884100,CNN,CNN;Sub-PCA;MOMENT (ZS);MOMENT (FT);SR;POLY;TimesNet;OmniAnomaly;LSTMAD;Lag-Llama
+390_UCR_id_88_Medical_tr_7500_1st_17000,KShapeAD,KShapeAD;SAND;MatrixProfile;Series2Graph;Sub-PCA;Sub-KNN;LOF;KMeansAD;USAD;Sub-LOF
+392_UCR_id_90_HumanActivity_tr_48750_1st_130700,LOF,LOF;Sub-LOF;KShapeAD;Sub-MCD;MatrixProfile;KMeansAD;Sub-KNN;SAND;TimesFM;Chronos
+393_UCR_id_91_Environment_tr_2046_1st_4852,MatrixProfile,MatrixProfile;Sub-LOF;KShapeAD;Sub-HBOS;LOF;Sub-KNN;KMeansAD;SAND;Sub-MCD;Sub-OCSVM
+394_UCR_id_92_Medical_tr_9967_1st_28995,Sub-LOF,Sub-LOF;LOF;POLY;Series2Graph;Sub-PCA;OmniAnomaly;SR;LSTMAD;CNN;Lag-Llama
+399_UCR_id_97_Facility_tr_19948_1st_52000,SAND,SAND;KShapeAD;Sub-KNN;MatrixProfile;Series2Graph;KMeansAD;Sub-HBOS;Sub-IForest;Sub-LOF;AutoEncoder
+401_UCR_id_99_HumanActivity_tr_1671_1st_5920,Sub-LOF,Sub-LOF;LOF;SAND;Sub-PCA;KShapeAD;Series2Graph;MOMENT (FT);MatrixProfile;POLY;Sub-IForest
+409_UCR_id_107_Facility_tr_20000_1st_67950,Series2Graph,Series2Graph;KShapeAD;Sub-PCA;SAND;CNN;POLY;Sub-LOF;MOMENT (ZS);MOMENT (FT);Sub-IForest
+414_UCR_id_112_HumanActivity_tr_48750_1st_143411,LOF,LOF;Sub-LOF;KShapeAD;Sub-MCD;MatrixProfile;KMeansAD;Sub-KNN;SAND;TimesFM;Chronos
+415_UCR_id_113_Medical_tr_3000_1st_8612,KMeansAD,KMeansAD;MatrixProfile;KShapeAD;Sub-KNN;Sub-LOF;LOF;SAND;Series2Graph;Sub-MCD;Sub-OCSVM
+417_UCR_id_115_Sensor_tr_2750_1st_5400,KShapeAD,KShapeAD;KMeansAD;SAND;MatrixProfile;Sub-KNN;Sub-LOF;Series2Graph;LOF;Sub-MCD;Sub-HBOS
+421_UCR_id_119_HumanActivity_tr_48750_1st_130700,Sub-MCD,Sub-MCD;Sub-LOF;SR;LOF;TimesFM;KShapeAD;Chronos;USAD;MatrixProfile;Sub-PCA
+423_UCR_id_121_Facility_tr_13750_1st_52600,LOF,LOF;Sub-LOF;KShapeAD;Sub-KNN;SAND;KMeansAD;MatrixProfile;Series2Graph;IForest;Sub-PCA
+430_UCR_id_128_HumanActivity_tr_12500_1st_46500,Sub-LOF,Sub-LOF;MatrixProfile;KShapeAD;LOF;AutoEncoder;Sub-KNN;LSTMAD;OFA;KMeansAD;SAND
+434_UCR_id_132_Medical_tr_14750_1st_57530,KShapeAD,KShapeAD;MatrixProfile;SAND;Sub-LOF;LOF;Sub-KNN;Sub-PCA;USAD;Series2Graph;KMeansAD
+441_UCR_id_139_Facility_tr_7500_1st_13400,SAND,SAND;KShapeAD;Sub-KNN;MatrixProfile;KMeansAD;Series2Graph;Sub-LOF;Sub-PCA;LOF;Sub-IForest
+446_UCR_id_144_Medical_tr_7500_1st_17000,KShapeAD,KShapeAD;SAND;MatrixProfile;Sub-PCA;Series2Graph;Sub-KNN;USAD;LOF;KMeansAD;Sub-LOF
+447_UCR_id_145_Medical_tr_9625_1st_12240,MatrixProfile,MatrixProfile;Series2Graph;OmniAnomaly;Sub-PCA;USAD;Sub-MCD;Sub-KNN;SR;Sub-LOF;MOMENT (FT)
+452_UCR_id_150_Facility_tr_10000_1st_35774,KShapeAD,KShapeAD;Sub-KNN;MatrixProfile;SAND;Sub-LOF;Sub-PCA;Series2Graph;LOF;AutoEncoder;USAD
+460_UCR_id_158_Medical_tr_7487_1st_27862,Sub-PCA,Sub-PCA;USAD;OmniAnomaly;Series2Graph;IForest;MOMENT (FT);MOMENT (ZS);KMeansAD;TranAD;LSTMAD
+461_UCR_id_159_Medical_tr_45096_1st_131200,MatrixProfile,MatrixProfile;Series2Graph;Sub-LOF;KShapeAD;LOF;SAND;Sub-MCD;Sub-KNN;OmniAnomaly;POLY
+463_UCR_id_161_Environment_tr_2046_1st_6006,MatrixProfile,MatrixProfile;KShapeAD;Sub-LOF;Sub-HBOS;LOF;KMeansAD;Sub-KNN;SAND;Sub-MCD;Sub-OCSVM
+464_UCR_id_162_Medical_tr_7487_1st_16390,Sub-PCA,Sub-PCA;USAD;OmniAnomaly;Series2Graph;IForest;MOMENT (FT);MOMENT (ZS);KMeansAD;TranAD;LSTMAD
+471_UCR_id_169_Facility_tr_10000_1st_35774,KShapeAD,KShapeAD;MatrixProfile;SAND;Sub-KNN;KMeansAD;AutoEncoder;LOF;Series2Graph;Sub-PCA;Sub-OCSVM
+473_UCR_id_171_HumanActivity_tr_2617_1st_7290,Sub-PCA,Sub-PCA;LOF;Sub-LOF;MOMENT (FT);POLY;MOMENT (ZS);SAND;KShapeAD;Sub-IForest;Series2Graph
+474_UCR_id_172_Environment_tr_2046_1st_6520,MatrixProfile,MatrixProfile;KShapeAD;Sub-LOF;Sub-HBOS;LOF;KMeansAD;Sub-KNN;SAND;Sub-MCD;Sub-OCSVM
+484_UCR_id_182_Medical_tr_1875_1st_5759,Sub-KNN,Sub-KNN;MatrixProfile;KShapeAD;KMeansAD;LOF;Sub-LOF;Sub-MCD;SR;Series2Graph;TimesFM
+486_UCR_id_184_Medical_tr_1875_1st_5607,Sub-KNN,Sub-KNN;MatrixProfile;KShapeAD;KMeansAD;LOF;Sub-LOF;SR;TimesFM;TimesNet;Chronos
+488_UCR_id_186_Medical_tr_7500_1st_16000,KShapeAD,KShapeAD;MatrixProfile;SAND;Sub-PCA;LOF;USAD;Sub-KNN;Series2Graph;POLY;KMeansAD
+490_UCR_id_188_Medical_tr_14750_1st_47530,SAND,SAND;KShapeAD;MatrixProfile;Sub-LOF;LOF;Sub-KNN;Sub-PCA;MOMENT (ZS);MOMENT (FT);USAD
+493_UCR_id_191_Sensor_tr_2847_1st_9330,Series2Graph,Series2Graph;KShapeAD;SAND;Sub-KNN;MatrixProfile;Sub-IForest;AutoEncoder;Sub-HBOS;KMeansAD;Sub-LOF
+495_UCR_id_193_Environment_tr_2046_1st_6520,MatrixProfile,MatrixProfile;KShapeAD;Sub-HBOS;LOF;Sub-LOF;KMeansAD;Sub-KNN;SAND;Sub-OCSVM;Sub-MCD
+496_UCR_id_194_Environment_tr_2046_1st_5391,MatrixProfile,MatrixProfile;KShapeAD;Sub-HBOS;LOF;Sub-LOF;KMeansAD;Sub-KNN;SAND;Sub-OCSVM;Sub-MCD
+497_UCR_id_195_Facility_tr_32372_1st_114000,LOF,LOF;Sub-LOF;Sub-MCD;SAND;KShapeAD;KMeansAD;MatrixProfile;SR;Sub-KNN;TimesFM
+506_UCR_id_204_Environment_tr_2046_1st_5549,MatrixProfile,MatrixProfile;KShapeAD;Sub-HBOS;LOF;Sub-LOF;KMeansAD;Sub-KNN;SAND;Sub-OCSVM;Sub-MCD
+510_UCR_id_208_Facility_tr_50000_1st_126920,Sub-LOF,Sub-LOF;Series2Graph;OmniAnomaly;LOF;LSTMAD;TranAD;Sub-KNN;Sub-PCA;USAD;KShapeAD
+512_UCR_id_210_HumanActivity_tr_1671_1st_2764,SAND,SAND;KShapeAD;Sub-LOF;LOF;Sub-PCA;MOMENT (FT);MOMENT (ZS);POLY;Series2Graph;MatrixProfile
+513_UCR_id_211_Medical_tr_9967_1st_26929,Sub-LOF,Sub-LOF;MatrixProfile;Sub-KNN;LOF;LSTMAD;CNN;Sub-MCD;Sub-OCSVM;AutoEncoder;KMeansAD
+520_UCR_id_218_Medical_tr_9567_1st_16000,Series2Graph,Series2Graph;MatrixProfile;OmniAnomaly;Sub-MCD;Sub-LOF;POLY;Sub-PCA;Sub-KNN;SR;USAD
+527_UCR_id_225_Medical_tr_3000_1st_5948,KMeansAD,KMeansAD;Sub-KNN;MatrixProfile;KShapeAD;Sub-LOF;SAND;Series2Graph;LOF;Sub-MCD;Sub-OCSVM
+529_UCR_id_227_Facility_tr_19948_1st_52000,KShapeAD,KShapeAD;SAND;Sub-KNN;Series2Graph;KMeansAD;MatrixProfile;Sub-LOF;Sub-HBOS;Sub-IForest;AutoEncoder
+534_SMAP_id_4_Sensor_tr_1968_1st_4370,Sub-PCA,Sub-PCA;SR;OmniAnomaly;Series2Graph;POLY;CNN;LSTMAD;TimesFM;Chronos;TranAD
+540_SMAP_id_10_Sensor_tr_2051_1st_4575,Sub-KNN,Sub-KNN;MOMENT (FT);KShapeAD;KMeansAD;MOMENT (ZS);MatrixProfile;Sub-MCD;Sub-PCA;SAND;USAD
+541_SMAP_id_11_Sensor_tr_1832_1st_5300,USAD,USAD;MOMENT (ZS);Sub-PCA;MOMENT (FT);OmniAnomaly;MatrixProfile;SR;LSTMAD;Series2Graph;Sub-IForest
+542_SMAP_id_12_Sensor_tr_1908_1st_4690,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);IForest;USAD;OmniAnomaly;SR;TranAD;LSTMAD;MatrixProfile
+549_SMAP_id_19_Sensor_tr_1998_1st_2098,Sub-KNN,Sub-KNN;KShapeAD;MatrixProfile;KMeansAD;Sub-LOF;SAND;Sub-OCSVM;Sub-MCD;LOF;AutoEncoder
+550_SWaT_id_1_Sensor_tr_43700_1st_43800,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);IForest;USAD;OmniAnomaly;LSTMAD;TranAD;SR;MatrixProfile
+551_YAHOO_id_1_Synthetic_tr_500_1st_893,Chronos,Chronos;TimesFM;Lag-Llama;KShapeAD;SAND;SR;MatrixProfile;Series2Graph;KMeansAD;Sub-KNN
+553_YAHOO_id_3_WebService_tr_500_1st_237,CNN,CNN;LSTMAD;Lag-Llama;TimesFM;Chronos;SR;MOMENT (ZS);MOMENT (FT);TimesNet;AutoEncoder
+556_YAHOO_id_6_WebService_tr_500_1st_359,CNN,CNN;SR;TimesFM;Chronos;Lag-Llama;LSTMAD;KMeansAD;MatrixProfile;MOMENT (FT);TimesNet
+566_YAHOO_id_16_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;Lag-Llama;KShapeAD;SR;MatrixProfile;SAND;KMeansAD;Sub-KNN;Series2Graph
+570_YAHOO_id_20_Synthetic_tr_500_1st_658,TimesFM,TimesFM;Chronos;Lag-Llama;KShapeAD;SAND;SR;MatrixProfile;KMeansAD;Series2Graph;Sub-KNN
+571_YAHOO_id_21_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;KShapeAD;SAND;KMeansAD;MatrixProfile;Series2Graph;Sub-KNN;LOF;Sub-MCD
+579_YAHOO_id_29_WebService_tr_500_1st_1342,Lag-Llama,Lag-Llama;TimesFM;Chronos;SR;CNN;KMeansAD;LSTMAD;Sub-MCD;LOF;Series2Graph
+585_YAHOO_id_35_WebService_tr_500_1st_577,Lag-Llama,Lag-Llama;TimesFM;Chronos;SR;CNN;KMeansAD;Sub-MCD;LSTMAD;LOF;MatrixProfile
+590_YAHOO_id_40_Synthetic_tr_500_1st_658,TimesFM,TimesFM;Chronos;KShapeAD;SAND;KMeansAD;MatrixProfile;Series2Graph;Sub-KNN;Sub-MCD;SR
+592_YAHOO_id_42_WebService_tr_500_1st_28,TimesFM,TimesFM;Chronos;Lag-Llama;MatrixProfile;KMeansAD;Sub-KNN;Sub-MCD;TimesNet;Sub-LOF;SR
+598_YAHOO_id_48_Synthetic_tr_500_1st_658,TimesFM,TimesFM;Chronos;KShapeAD;Lag-Llama;MatrixProfile;KMeansAD;SAND;SR;Sub-KNN;LOF
+603_YAHOO_id_53_Synthetic_tr_500_1st_893,TimesFM,TimesFM;Chronos;KShapeAD;Lag-Llama;MatrixProfile;SAND;KMeansAD;SR;Sub-KNN;LOF
+605_YAHOO_id_55_Synthetic_tr_500_1st_893,LOF,LOF;TimesFM;Chronos;Sub-LOF;MOMENT (FT);Lag-Llama;MOMENT (ZS);KShapeAD;SR;MatrixProfile
+606_YAHOO_id_56_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;KShapeAD;MatrixProfile;SAND;Lag-Llama;LOF;SR;POLY;Series2Graph
+618_YAHOO_id_68_Synthetic_tr_500_1st_893,Chronos,Chronos;TimesFM;KShapeAD;KMeansAD;SAND;MatrixProfile;Sub-KNN;Series2Graph;Lag-Llama;Sub-MCD
+619_YAHOO_id_69_WebService_tr_500_1st_8,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;FITS
+621_YAHOO_id_71_WebService_tr_500_1st_721,TimesFM,TimesFM;Chronos;Lag-Llama;SR;CNN;KMeansAD;MOMENT (FT);MOMENT (ZS);Sub-MCD;AutoEncoder
+630_YAHOO_id_80_WebService_tr_500_1st_631,SR,SR;TimesFM;Lag-Llama;CNN;Chronos;LSTMAD;KMeansAD;LOF;MOMENT (FT);AutoEncoder
+631_YAHOO_id_81_WebService_tr_500_1st_96,TimesFM,TimesFM;Chronos;KMeansAD;Lag-Llama;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;Sub-HBOS
+635_YAHOO_id_85_Synthetic_tr_500_1st_658,TimesFM,TimesFM;Chronos;KShapeAD;Lag-Llama;MatrixProfile;SAND;KMeansAD;SR;Sub-KNN;Series2Graph
+637_YAHOO_id_87_WebService_tr_500_1st_338,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;FITS
+641_YAHOO_id_91_WebService_tr_500_1st_149,TimesFM,TimesFM;Chronos;Lag-Llama;MatrixProfile;KMeansAD;Sub-KNN;Sub-MCD;TimesNet;Sub-LOF;SR
+645_YAHOO_id_95_WebService_tr_500_1st_1047,CNN,CNN;TimesFM;Chronos;Lag-Llama;SR;LSTMAD;MOMENT (ZS);MOMENT (FT);TimesNet;KMeansAD
+649_YAHOO_id_99_WebService_tr_500_1st_1386,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;FITS
+660_YAHOO_id_110_WebService_tr_500_1st_307,TimesFM,TimesFM;Chronos;Lag-Llama;SR;CNN;MOMENT (ZS);MOMENT (FT);KMeansAD;LSTMAD;TimesNet
+661_YAHOO_id_111_WebService_tr_500_1st_279,Lag-Llama,Lag-Llama;TimesFM;Chronos;SR;CNN;KMeansAD;LSTMAD;Sub-MCD;LOF;TimesNet
+662_YAHOO_id_112_WebService_tr_500_1st_361,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;FITS
+664_YAHOO_id_114_Synthetic_tr_500_1st_658,TimesFM,TimesFM;Chronos;Lag-Llama;KShapeAD;SAND;MatrixProfile;LOF;SR;CNN;Sub-PCA
+667_YAHOO_id_117_WebService_tr_500_1st_421,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;LOF;MatrixProfile;TimesNet;Sub-LOF;Sub-KNN;SR
+668_YAHOO_id_118_WebService_tr_500_1st_112,Lag-Llama,Lag-Llama;TimesFM;Chronos;SR;CNN;KMeansAD;LSTMAD;Sub-MCD;LOF;Series2Graph
+669_YAHOO_id_119_WebService_tr_500_1st_21,CNN,CNN;TimesFM;Chronos;Lag-Llama;SR;LSTMAD;MOMENT (ZS);MOMENT (FT);TimesNet;KMeansAD
+674_YAHOO_id_124_WebService_tr_500_1st_514,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Sub-PCA;SR;USAD;OmniAnomaly;IForest;Series2Graph;LSTMAD;Lag-Llama
+675_YAHOO_id_125_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;KShapeAD;SAND;KMeansAD;MatrixProfile;Series2Graph;Sub-KNN;Sub-MCD;SR
+678_YAHOO_id_128_WebService_tr_500_1st_665,CNN,CNN;TimesFM;Chronos;Lag-Llama;SR;LSTMAD;MOMENT (ZS);MOMENT (FT);TimesNet;KMeansAD
+685_YAHOO_id_135_WebService_tr_500_1st_121,TimesFM,TimesFM;Chronos;KMeansAD;Lag-Llama;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;Sub-HBOS
+687_YAHOO_id_137_WebService_tr_500_1st_89,CNN,CNN;LSTMAD;Lag-Llama;TimesFM;Chronos;SR;MOMENT (ZS);TimesNet;MOMENT (FT);KShapeAD
+689_YAHOO_id_139_WebService_tr_500_1st_1073,SR,SR;TimesFM;Lag-Llama;Chronos;CNN;LSTMAD;KMeansAD;LOF;Sub-KNN;Sub-MCD
+691_YAHOO_id_141_WebService_tr_500_1st_57,TimesFM,TimesFM;Chronos;Lag-Llama;MatrixProfile;KMeansAD;TimesNet;SR;CNN;LSTMAD;Sub-KNN
+692_YAHOO_id_142_WebService_tr_500_1st_294,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;FITS
+694_YAHOO_id_144_Synthetic_tr_500_1st_658,Chronos,Chronos;TimesFM;KShapeAD;KMeansAD;SAND;MatrixProfile;Lag-Llama;Sub-KNN;SR;LOF
+696_YAHOO_id_146_Synthetic_tr_500_1st_893,Sub-LOF,Sub-LOF;MOMENT (ZS);MOMENT (FT);LOF;POLY;Series2Graph;OFA;AutoEncoder;TimesNet;TimesFM
+697_YAHOO_id_147_WebService_tr_500_1st_225,SR,SR;TimesFM;Lag-Llama;CNN;Chronos;LSTMAD;KMeansAD;LOF;MOMENT (FT);AutoEncoder
+705_YAHOO_id_155_WebService_tr_500_1st_1279,USAD,USAD;Sub-PCA;MOMENT (FT);MOMENT (ZS);IForest;SR;OmniAnomaly;Series2Graph;MatrixProfile;Sub-KNN
+707_YAHOO_id_157_WebService_tr_500_1st_137,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;MatrixProfile;Sub-KNN;Sub-MCD;Sub-LOF;LOF;MOMENT (FT)
+708_YAHOO_id_158_WebService_tr_500_1st_165,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;FITS
+713_YAHOO_id_163_WebService_tr_500_1st_66,TimesFM,TimesFM;Chronos;Lag-Llama;CNN;SR;KMeansAD;MOMENT (ZS);MOMENT (FT);Sub-MCD;AutoEncoder
+717_YAHOO_id_167_WebService_tr_500_1st_84,Lag-Llama,Lag-Llama;TimesFM;Chronos;SR;CNN;LSTMAD;KMeansAD;LOF;Sub-LOF;MatrixProfile
+718_YAHOO_id_168_WebService_tr_500_1st_263,TimesFM,TimesFM;Chronos;Lag-Llama;SR;KMeansAD;CNN;Sub-MCD;LOF;MatrixProfile;Sub-KNN
+720_YAHOO_id_170_WebService_tr_500_1st_3,TimesFM,TimesFM;Chronos;Lag-Llama;MatrixProfile;KMeansAD;Sub-KNN;Sub-MCD;TimesNet;Sub-LOF;SR
+725_YAHOO_id_175_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;Lag-Llama;Sub-LOF;KShapeAD;LOF;SAND;KMeansAD;POLY;MatrixProfile
+727_YAHOO_id_177_WebService_tr_500_1st_82,Lag-Llama,Lag-Llama;TimesFM;Chronos;SR;CNN;KMeansAD;LSTMAD;Sub-MCD;LOF;Series2Graph
+728_YAHOO_id_178_WebService_tr_500_1st_68,Chronos,Chronos;TimesFM;Lag-Llama;MatrixProfile;KMeansAD;LSTMAD;SR;CNN;Sub-LOF;Sub-KNN
+729_YAHOO_id_179_WebService_tr_500_1st_559,Lag-Llama,Lag-Llama;Chronos;TimesFM;SR;CNN;LSTMAD;KMeansAD;Sub-LOF;LOF;MatrixProfile
+730_YAHOO_id_180_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;KShapeAD;Lag-Llama;SAND;MatrixProfile;LOF;SR;Series2Graph;POLY
+734_YAHOO_id_184_WebService_tr_500_1st_768,LSTMAD,LSTMAD;CNN;TimesFM;Lag-Llama;Chronos;OmniAnomaly;SR;Series2Graph;LOF;MOMENT (FT)
+740_YAHOO_id_190_WebService_tr_500_1st_0,CNN,CNN;Lag-Llama;TimesFM;Chronos;SR;LSTMAD;MOMENT (FT);MOMENT (ZS);KMeansAD;LOF
+743_YAHOO_id_193_WebService_tr_500_1st_133,Lag-Llama,Lag-Llama;Chronos;TimesFM;CNN;SR;LSTMAD;LOF;Sub-LOF;AutoEncoder;KMeansAD
+750_YAHOO_id_200_WebService_tr_500_1st_591,Lag-Llama,Lag-Llama;TimesFM;Chronos;MatrixProfile;KMeansAD;LOF;TimesNet;Sub-KNN;MOMENT (FT);Sub-LOF
+757_YAHOO_id_207_WebService_tr_500_1st_33,TimesFM,TimesFM;Chronos;Lag-Llama;KMeansAD;MatrixProfile;Sub-MCD;SR;CNN;Sub-KNN;Sub-LOF
+762_YAHOO_id_212_WebService_tr_500_1st_1055,TimesFM,TimesFM;Chronos;Lag-Llama;SR;LSTMAD;CNN;KMeansAD;MatrixProfile;Sub-LOF;LOF
+764_YAHOO_id_214_WebService_tr_500_1st_599,TimesFM,TimesFM;Chronos;Lag-Llama;KMeansAD;MatrixProfile;Sub-KNN;TimesNet;SR;Sub-LOF;Sub-MCD
+768_YAHOO_id_218_WebService_tr_500_1st_431,CNN,CNN;TimesFM;Lag-Llama;Chronos;SR;LSTMAD;MOMENT (ZS);MOMENT (FT);TimesNet;KMeansAD
+769_YAHOO_id_219_WebService_tr_500_1st_205,CNN,CNN;TimesFM;Lag-Llama;Chronos;SR;LSTMAD;MOMENT (ZS);MOMENT (FT);TimesNet;KMeansAD
+771_YAHOO_id_221_WebService_tr_500_1st_61,SR,SR;TimesFM;Lag-Llama;CNN;Chronos;LSTMAD;KMeansAD;LOF;MOMENT (FT);AutoEncoder
+775_YAHOO_id_225_Synthetic_tr_500_1st_658,Sub-LOF,Sub-LOF;LOF;MOMENT (FT);MOMENT (ZS);POLY;TimesFM;OFA;TimesNet;SR;CNN
+776_YAHOO_id_226_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;LOF;CNN;KMeansAD;Series2Graph;Lag-Llama;Sub-KNN;SR;KShapeAD
+777_YAHOO_id_227_Synthetic_tr_500_1st_623,TimesFM,TimesFM;LOF;Series2Graph;Chronos;CNN;Lag-Llama;KShapeAD;SAND;KMeansAD;POLY
+779_YAHOO_id_229_WebService_tr_500_1st_25,Lag-Llama,Lag-Llama;TimesFM;Chronos;SR;CNN;KMeansAD;MatrixProfile;LSTMAD;Sub-MCD;TimesNet
+785_YAHOO_id_235_Synthetic_tr_500_1st_658,TimesFM,TimesFM;Chronos;KShapeAD;KMeansAD;SAND;MatrixProfile;Lag-Llama;Series2Graph;SR;CNN
+787_YAHOO_id_237_Synthetic_tr_500_1st_623,TimesFM,TimesFM;Chronos;KShapeAD;Lag-Llama;MatrixProfile;SAND;KMeansAD;SR;Sub-KNN;Series2Graph
+788_YAHOO_id_238_WebService_tr_500_1st_973,Lag-Llama,Lag-Llama;Chronos;TimesFM;SR;CNN;LSTMAD;KMeansAD;Sub-LOF;LOF;MatrixProfile
+792_YAHOO_id_242_Synthetic_tr_500_1st_893,TimesFM,TimesFM;Chronos;KShapeAD;SAND;KMeansAD;MatrixProfile;Series2Graph;Sub-KNN;Sub-MCD;SR
+793_YAHOO_id_243_WebService_tr_500_1st_28,Chronos,Chronos;TimesFM;Lag-Llama;KMeansAD;Sub-KNN;MatrixProfile;Sub-MCD;Sub-LOF;TimesNet;FITS
+804_YAHOO_id_254_WebService_tr_500_1st_420,TimesFM,TimesFM;Lag-Llama;Chronos;SR;CNN;KMeansAD;LSTMAD;MatrixProfile;TimesNet;Sub-MCD
+805_YAHOO_id_255_WebService_tr_500_1st_95,TimesFM,TimesFM;Chronos;Lag-Llama;KMeansAD;SR;Sub-KNN;Sub-MCD;MatrixProfile;CNN;LSTMAD
+807_YAHOO_id_257_WebService_tr_500_1st_1210,CNN,CNN;LSTMAD;Lag-Llama;TimesFM;Chronos;SR;OmniAnomaly;Series2Graph;LOF;POLY
+819_Exathlon_id_10_Facility_tr_10766_1st_12590,Sub-PCA,Sub-PCA;MOMENT (ZS);MOMENT (FT);SR;CNN;KShapeAD;Lag-Llama;AutoEncoder;IForest;TimesNet
+821_Exathlon_id_12_Facility_tr_6985_1st_7085,Sub-PCA,Sub-PCA;CNN;SR;MOMENT (FT);MOMENT (ZS);KShapeAD;Series2Graph;LSTMAD;IForest;FITS
+823_Exathlon_id_14_Facility_tr_10766_1st_12590,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Sub-PCA;CNN;TimesNet;Series2Graph;POLY;SR;FITS;Lag-Llama
+827_Exathlon_id_18_Facility_tr_10766_1st_12590,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);Sub-IForest;Series2Graph;Lag-Llama;FITS;USAD;Sub-HBOS;TimesNet
+829_Exathlon_id_20_Facility_tr_10766_1st_12590,Sub-PCA,Sub-PCA;Series2Graph;SR;MOMENT (ZS);MOMENT (FT);TimesNet;AutoEncoder;TimesFM;Sub-IForest;CNN
+830_Exathlon_id_21_Facility_tr_10766_1st_12590,Sub-PCA,Sub-PCA;IForest;CNN;USAD;Series2Graph;MOMENT (FT);MOMENT (ZS);Sub-LOF;LOF;OmniAnomaly
+831_Exathlon_id_22_Facility_tr_11665_1st_13484,Sub-PCA,Sub-PCA;IForest;USAD;TranAD;OmniAnomaly;LSTMAD;SR;KShapeAD;CNN;AutoEncoder
+838_Exathlon_id_29_Facility_tr_10766_1st_12590,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Sub-PCA;Series2Graph;TimesNet;Sub-IForest;Sub-HBOS;FITS;CNN;KShapeAD
+843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Sub-KNN;KMeansAD;KShapeAD;SAND;Sub-LOF;Series2Graph;Sub-PCA;Sub-HBOS
+848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);IForest;CNN;OmniAnomaly;USAD;LSTMAD;TranAD;Series2Graph
+853_OPPORTUNITY_id_12_HumanActivity_tr_808_1st_908,MOMENT (FT),MOMENT (FT);MOMENT (ZS);SR;CNN;Series2Graph;Sub-PCA;OmniAnomaly;USAD;LSTMAD;FITS
+854_OPPORTUNITY_id_13_HumanActivity_tr_1477_1st_1577,Sub-PCA,Sub-PCA;MOMENT (FT);MOMENT (ZS);USAD;OmniAnomaly;IForest;TranAD;LSTMAD;SR;Series2Graph
+860_OPPORTUNITY_id_19_HumanActivity_tr_808_1st_908,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Sub-PCA;IForest;Series2Graph;OmniAnomaly;CNN;AutoEncoder;SR;LSTMAD
+866_OPPORTUNITY_id_25_HumanActivity_tr_6213_1st_7311,Sub-KNN,Sub-KNN;KMeansAD;SAND;KShapeAD;MatrixProfile;Sub-LOF;Sub-OCSVM;MOMENT (FT);MOMENT (ZS);Series2Graph
+868_OPPORTUNITY_id_27_HumanActivity_tr_2085_1st_2185,MOMENT (FT),MOMENT (FT);MOMENT (ZS);Sub-PCA;SR;CNN;LSTMAD;Series2Graph;OmniAnomaly;TimesNet;TranAD

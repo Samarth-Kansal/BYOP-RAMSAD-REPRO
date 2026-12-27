@@ -1,0 +1,3 @@
+query,domain,mode,k,used,detector,expected,vus,missing,oracle,neighbors,top10
+023_NAB_id_23_Facility_tr_4512_1st_16551,facility,alignment,6,6,MOMENT (FT),0.4936271936943133,0.1801247596740722,False,0.6879342198371887,008 003 644 009 001 010,MOMENT (FT)|MOMENT (ZS)|AutoEncoder|Series2Graph|Sub-LOF|Sub-PCA|KMeansAD|KShapeAD|Sub-KNN|USAD
+023_NAB_id_23_Facility_tr_4512_1st_16551,facility,chronos,6,6,KMeansAD,0.9820643464724222,0.5657855272293091,False,0.6879342198371887,644 701 672 562 552 680,KMeansAD|Chronos|TimesFM|Sub-KNN|SR|IForest|MatrixProfile|LOF|Lag-Llama|LSTMAD

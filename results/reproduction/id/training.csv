@@ -1,0 +1,2 @@
+fold,history,segments,missing_text,text_groups,train,validation,series_in_both,best_epoch,first_val_loss,best_val_loss,best_text_top1,train_seconds
+id,619,3264,62,21,2611,653,221,299,1.9195955991744995,0.21035344898700714,0.7886676875957122,110.44475850000163

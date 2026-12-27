@@ -1,0 +1,2 @@
+fold,history,segments,missing_text,text_groups,train,validation,series_in_both,best_epoch,first_val_loss,best_val_loss,best_text_top1,train_seconds
+pilot,20,21,0,2,16,5,0,285,0.9874659776687622,0.02355397492647171,1.0,16.095479042007355

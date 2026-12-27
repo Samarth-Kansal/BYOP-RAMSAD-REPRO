@@ -1,0 +1,3 @@
+scope,mode,verified,missing_scores,k6_fewer_than_six
+ood,chronos,8700,5,32
+ood,alignment,8700,14,33

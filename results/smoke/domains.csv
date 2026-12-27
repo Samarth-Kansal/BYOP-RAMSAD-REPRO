@@ -1,0 +1,10 @@
+domain,paper_train,paper_test,train,train_delta,test,test_delta
+Environment,14,6,14,0,6,0
+Facility,102,41,102,0,41,0
+Finance,14,6,14,0,6,0
+HumanActivity,41,17,41,0,17,0
+Medical,105,42,105,0,42,0
+Sensor,32,12,32,0,12,0
+Synthetic,87,35,87,0,35,0
+Traffic,4,2,4,0,2,0
+WebService,220,90,220,0,90,0

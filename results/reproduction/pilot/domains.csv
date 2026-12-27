@@ -1,0 +1,3 @@
+mode,domain,k,queries,mean_vus_pr,oracle,missing_as_zero,avg_neighbors
+alignment,facility,6,1,0.1801247596740722,0.6879342198371887,0,6.0
+chronos,facility,6,1,0.5657855272293091,0.6879342198371887,0,6.0

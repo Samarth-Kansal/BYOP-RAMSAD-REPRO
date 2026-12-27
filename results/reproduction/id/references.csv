@@ -1,0 +1,4 @@
+,mean_vus_pr
+oracle,0.865683708740658
+global_best_KShapeAD,0.4864735418958594
+uniform_random_expectation,0.3177741365031228

@@ -1,0 +1,5 @@
+mode,match_in_history,size,mean
+alignment,False,246,0.7422570350416179
+alignment,True,5,0.776115483045578
+chronos,False,246,0.7449979759592797
+chronos,True,5,0.7896448194980621

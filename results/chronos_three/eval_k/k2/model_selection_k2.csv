@@ -1,0 +1,2 @@
+time_series,selected_model,selected_models,rationale
+023_NAB_id_23_Facility_tr_4512_1st_16551,MOMENT (FT),MOMENT (FT),neighbor mean VUS argmax | K=2 | N=1 | highest mean VUS (0.4243)
