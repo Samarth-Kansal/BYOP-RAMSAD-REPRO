@@ -1,0 +1,21 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+/data/
+/outputs/
+/weights/
+/.cache/
+*.parquet
+*.npy
+*.safetensors
+*.pt
+
+# Local reports, study materials and launcher
+/output/
+/study/
+/notes/
+/Start RAMSAD.command
+*.log
+.env.*
